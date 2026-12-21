@@ -1,7 +1,7 @@
 pandas
 tqdm
 scikit-learn
-lightgbm==2.1.1
+lightgbm==4.7.0
 seaborn
 wfdb
 pywavelets==1.0.3
